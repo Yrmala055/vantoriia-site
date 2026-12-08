@@ -15,6 +15,9 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="canonical" href="https://vantoriia.com.ua/">
 <meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="uk" href="https://vantoriia.com.ua/">
+<link rel="alternate" hreflang="en" href="https://vantoriia.com.ua/en/">
+<link rel="alternate" hreflang="x-default" href="https://vantoriia.com.ua/">
 <meta property="og:site_name" content="Ванторія">
 <meta property="og:locale" content="uk_UA">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -218,6 +221,13 @@ h2{font-size:clamp(32px,4.6vw,52px);line-height:1.08;margin:12px 0 16px;font-wei
 .rm p{margin:0;color:var(--muted);font-size:15px}
 @media(max-width:960px){.road-map{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.road-map{grid-template-columns:1fr}}
+.lang{display:flex;gap:2px;padding:3px;border-radius:11px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-weight:800;font-size:13px}
+.lang a,.lang b{padding:6px 10px;border-radius:8px}
+.lang b{background:var(--accent);color:#1a1206}
+.lang a{opacity:.75}.lang a:hover{opacity:1;color:var(--accent2)}
+.lang.dl{display:inline-flex;margin-top:18px;font-size:15px}
+@media(max-width:960px){.nav .lang{margin-left:auto}.burger{margin-left:10px}}
+.langs{display:inline-flex;align-items:center;gap:8px;margin:-14px 0 26px;color:#c7d4ce;font-size:15px;font-weight:600}
 .contact{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%)}
 .cbox{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .cbox a{display:flex;align-items:center;gap:18px;padding:26px 24px;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);transition:transform .25s,border-color .25s,box-shadow .25s}
@@ -287,6 +297,7 @@ footer .bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;fl
       <li><a href="#community">Спільнота</a></li>
       <li><a href="#contact">Зв'язок</a></li>
     </ul>
+    <div class="lang"><b>UA</b><a href="en/" hreflang="en">EN</a></div>
     <div class="socials" data-socials></div>
     <button class="burger" id="burger" aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
@@ -300,6 +311,7 @@ footer .bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;fl
   <a class="l" href="#community">Спільнота</a>
   <a class="l" href="#contact">Зв'язок</a>
   <a class="l" href="#faq">FAQ</a>
+  <div class="lang dl"><b>UA</b><a href="en/" hreflang="en">EN</a></div>
   <div class="socials" data-socials></div>
 </div>
 
@@ -310,6 +322,7 @@ footer .bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;fl
       <span class="pill rv"><i></i>Закритий тест · версія 1.19</span>
       <div class="htitle rv d1"><img class="appicon" src="img/icon.png" alt="Іконка гри Ванторія"><h1>ВАНТО<span>РІЯ</span></h1></div>
       <p class="lead rv d2">Почни зі старенької «Таврії» і першої посилки. Збери автопарк, найми водіїв, затюнінгуй техніку і збудуй свою транспортну компанію на всю Україну та Європу.</p>
+      <div class="langs rv d3">🇺🇦 Українська · 🇬🇧 English — мова телефона ставиться сама</div>
       <div class="btns rv d3">
         <span class="btn primary soon"><svg><use href="#s-gp"/></svg><span><small>Скоро в</small>Google Play</span></span>
         <span class="btn soon"><svg><use href="#s-ap"/></svg><span><small>Скоро в</small>App Store</span></span>
@@ -509,6 +522,7 @@ footer .bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;fl
       <details><summary>Коли вийде гра?</summary><p>Зараз іде закритий тест. Дату релізу першими оголосимо в Telegram і Discord.</p></details>
       <details><summary>На яких пристроях можна грати?</summary><p>Ванторія виходить на Android та iOS.</p></details>
       <details><summary>Чи потрібен інтернет?</summary><p>Ні, соло-режим працює повністю офлайн. Онлайн-функції з'являться згодом.</p></details>
+      <details><summary>Якими мовами гра?</summary><p>Українською та англійською. Гра сама вмикає мову твого телефона, а змінити її можна в налаштуваннях.</p></details>
       <details><summary>Скільки триває гра?</summary><p>Довго. Перший тягач з'являється приблизно за тиждень, якщо грати годину на день, топовий — приблизно за два місяці. А далі є рівні компанії, цілі й нові машини та країни з оновленнями.</p></details>
       <details><summary>Як потрапити в тест?</summary><p>Приєднуйся до нашого Discord і стеж за Telegram: там ми анонсуємо набір тестерів.</p></details>
       <details><summary>Куди писати про баги та ідеї?</summary><p>У наш Telegram-бот <a href="https://t.me/vantoriia_help_bot" target="_blank" rel="noopener" style="color:var(--accent2)">@vantoriia_help_bot</a>, у Discord-сервер гри або на пошту <a href="mailto:vantoriia.game@gmail.com" style="color:var(--accent2)">vantoriia.game@gmail.com</a>.</p></details>
