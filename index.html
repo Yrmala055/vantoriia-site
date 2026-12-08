@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ванторія (Vantoriia) — українська гра про далекобійників</title>
-<meta name="description" content="Ванторія (Vantoriia) — українська мобільна гра про вантажоперевезення Україною та Європою. Бери вантажі, купуй машини, будуй свою транспортну компанію.">
+<meta name="description" content="Ванторія (Vantoriia) — українська мобільна гра про далекобійників: 45 машин, 130+ міст, тюнінг, наймані водії, контракти і своя транспортна компанія.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ванторія — українська гра про далекобійників">
-<meta property="og:description" content="Вантажі Україною та Європою, свій автопарк, своя транспортна компанія. Скоро на Android та iOS.">
+<meta property="og:description" content="Від старої «Таврії» до своєї транспортної компанії: 45 машин, 130+ міст, тюнінг і наймані водії. Скоро на Android та iOS.">
 <meta property="og:image" content="https://vantoriia.com.ua/img/hero.jpg">
 <meta property="og:url" content="https://vantoriia.com.ua/">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,11 +17,11 @@
 <meta name="robots" content="index,follow">
 <meta property="og:site_name" content="Ванторія">
 <meta property="og:locale" content="uk_UA">
-<link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","name":"Ванторія","alternateName":["Vantoriia","Vantoria","Ванторія гра"],"url":"https://vantoriia.com.ua/","inLanguage":"uk"},
-{"@type":"VideoGame","name":"Ванторія","alternateName":"Vantoriia","url":"https://vantoriia.com.ua/","image":"https://vantoriia.com.ua/img/hero.jpg","description":"Українська мобільна гра про далекобійників: вантажі Україною та Європою, свій автопарк і транспортна компанія.","genre":["Симулятор","Тайкун"],"gamePlatform":["Android","iOS"],"inLanguage":"uk","sameAs":["https://t.me/vantoriia","https://discord.gg/BcCzTnazy4"]}
+{"@type":"VideoGame","name":"Ванторія","alternateName":"Vantoriia","url":"https://vantoriia.com.ua/","image":"https://vantoriia.com.ua/img/hero.jpg","description":"Українська мобільна гра про далекобійників: 45 машин і 9 причепів, 130+ міст у 6 країнах, тюнінг, наймані водії, контракти і своя транспортна компанія.","genre":["Симулятор","Тайкун"],"gamePlatform":["Android","iOS"],"inLanguage":"uk","sameAs":["https://t.me/vantoriia","https://discord.gg/BcCzTnazy4"]}
 ]}
 </script>
 
@@ -92,7 +92,7 @@ h1 span{background:linear-gradient(180deg,var(--accent2),var(--accent));-webkit-
 .btn.primary:hover{background:var(--accent2);box-shadow:0 14px 36px rgba(242,163,58,.35)}
 .btn.soon{opacity:.6;pointer-events:none}
 .btn small{display:block;font-size:11px;font-weight:600;opacity:.75;line-height:1}
-.phone{justify-self:center;width:min(290px,calc((100vh - 200px) * .46));aspect-ratio:676/1468;border-radius:44px;padding:12px;background:#070b09;box-shadow:0 0 0 2px #2c4a40,0 40px 90px rgba(0,0,0,.65);animation:float 6s ease-in-out infinite}
+.phone{justify-self:center;width:min(300px,calc((100vh - 200px) * .62));aspect-ratio:720/1128;border-radius:44px;padding:12px;background:#070b09;box-shadow:0 0 0 2px #2c4a40,0 40px 90px rgba(0,0,0,.65);animation:float 6s ease-in-out infinite}
 .phone img{width:100%;height:100%;object-fit:cover;border-radius:34px}
 @keyframes float{0%,100%{transform:rotate(3deg) translateY(0)}50%{transform:rotate(3deg) translateY(-14px)}}
 .scroll{position:absolute;left:50%;bottom:26px;z-index:1;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.35);border-radius:14px}
@@ -148,7 +148,7 @@ h2{font-size:clamp(32px,4.6vw,52px);line-height:1.08;margin:12px 0 16px;font-wei
 .fleet{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .car{position:relative;background:linear-gradient(180deg,#fdfaf3,#efe6d3);border-radius:var(--radius);overflow:hidden;color:#1d2a24;transition:transform .25s,box-shadow .25s}
 .car:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(0,0,0,.4)}
-.car img{aspect-ratio:7/5;object-fit:contain;width:100%;padding:16px 12px 0;transition:transform .35s}
+.car img{aspect-ratio:7/5;object-fit:contain;width:100%;padding:16px 12px 0;mix-blend-mode:multiply;transition:transform .35s}
 .car:hover img{transform:scale(1.06) translateX(4px)}
 .car div{padding:10px 18px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .car h3{margin:0;font-size:16px}
@@ -181,6 +181,42 @@ h2{font-size:clamp(32px,4.6vw,52px);line-height:1.08;margin:12px 0 16px;font-wei
 @media(max-width:960px){.community{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.community{grid-template-columns:1fr}}
 
+
+.htitle{display:flex;align-items:center;gap:22px;margin:22px 0 20px}
+.htitle h1{margin:0}
+.appicon{width:clamp(70px,9vw,112px);height:auto;border-radius:24%;box-shadow:0 14px 40px rgba(0,0,0,.5),0 0 0 2px rgba(255,255,255,.08)}
+.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative;counter-reset:p}
+.path::before{content:"";position:absolute;left:6%;right:6%;top:92px;height:4px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--accent) 0 26px,transparent 26px 44px);opacity:.45}
+.path li{position:relative;text-align:center;padding:0 6px}
+.path .pic{background:linear-gradient(180deg,#fdfaf3,#efe6d3);border-radius:var(--radius);padding:12px;margin-bottom:16px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.path .pic img{margin:0;filter:none}
+.path img{height:150px;width:100%;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 18px 24px rgba(0,0,0,.45));margin-bottom:14px;transition:transform .3s}
+.path li:hover img{transform:translateY(-6px) scale(1.04)}
+.path b{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--accent);color:#1a1206;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+.path h3{margin:12px 0 6px;font-size:20px}
+.path p{margin:0;color:var(--muted);font-size:15px}
+@media(max-width:900px){.path{grid-template-columns:repeat(2,1fr);row-gap:40px}.path::before{display:none}}
+@media(max-width:480px){.path{grid-template-columns:1fr}}
+.feat .ic{font-size:26px}
+@media(max-width:520px){.htitle{gap:14px}.htitle h1{font-size:11vw}.appicon{width:62px}.car div{flex-direction:column;align-items:flex-start;padding:8px 14px 14px}.car h3{font-size:15px}}
+.gallery{display:flex;gap:22px;overflow-x:auto;padding:10px max(24px,calc((100vw - 1180px)/2 + 24px)) 30px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.gallery button{all:unset;cursor:zoom-in;flex:0 0 auto;width:min(230px,62vw);scroll-snap-align:center;text-align:center;transition:transform .25s}
+.gallery button:hover{transform:translateY(-6px)}
+.gallery img{width:100%;aspect-ratio:720/1128;object-fit:cover;border-radius:28px;border:8px solid #070b09;box-shadow:0 26px 50px rgba(0,0,0,.5)}
+.gallery span{display:block;margin-top:14px;font-weight:700;color:var(--muted)}
+.trailers{display:grid;background:linear-gradient(180deg,#fdfaf3,#efe6d3);border-radius:var(--radius);padding:8px;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:18px}
+.trailers img{width:100%;aspect-ratio:2/1;object-fit:contain;mix-blend-mode:multiply;border-radius:var(--radius);padding:14px}
+@media(max-width:960px){.trailers{grid-template-columns:repeat(2,1fr)}}
+.map .shots button{width:70%;max-width:300px}
+.map .shots button:last-child{margin-top:0}
+.road-map{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rm{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
+.rm em{font-style:normal;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);border:1px dashed var(--line);padding:3px 10px;border-radius:999px}
+.rm em.now{color:#1a1206;background:var(--accent);border:0}
+.rm h3{margin:16px 0 6px;font-size:19px}
+.rm p{margin:0;color:var(--muted);font-size:15px}
+@media(max-width:960px){.road-map{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.road-map{grid-template-columns:1fr}}
 .contact{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%)}
 .cbox{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .cbox a{display:flex;align-items:center;gap:18px;padding:26px 24px;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);transition:transform .25s,border-color .25s,box-shadow .25s}
@@ -240,15 +276,15 @@ footer .bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;fl
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand" href="#"><img src="img/favicon.png" alt=""><span class="bt">ВАНТО<span>РІЯ</span></span></a>
+    <a class="brand" href="#"><img src="img/icon.png" alt=""><span class="bt">ВАНТО<span>РІЯ</span></span></a>
     <ul>
       <li><a href="#game">Гра</a></li>
-      <li><a href="#play">Як грати</a></li>
+      <li><a href="#screens">Скріни</a></li>
       <li><a href="#fleet">Автопарк</a></li>
       <li><a href="#map">Карта</a></li>
+      <li><a href="#next">Що далі</a></li>
       <li><a href="#community">Спільнота</a></li>
       <li><a href="#contact">Зв'язок</a></li>
-      <li><a href="#faq">FAQ</a></li>
     </ul>
     <div class="socials" data-socials></div>
     <button class="burger" id="burger" aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -256,9 +292,10 @@ footer .bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;fl
 </header>
 <div class="drawer" id="drawer">
   <a class="l" href="#game">Гра</a>
-  <a class="l" href="#play">Як грати</a>
+  <a class="l" href="#screens">Скріни</a>
   <a class="l" href="#fleet">Автопарк</a>
   <a class="l" href="#map">Карта</a>
+  <a class="l" href="#next">Що далі</a>
   <a class="l" href="#community">Спільнота</a>
   <a class="l" href="#contact">Зв'язок</a>
   <a class="l" href="#faq">FAQ</a>
@@ -269,9 +306,9 @@ footer .bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;fl
   <div class="bgimg" id="heroBg"></div>
   <div class="wrap">
     <div>
-      <span class="pill rv"><i></i>Закритий тест · скоро реліз</span>
-      <h1 class="rv d1">ВАНТО<span>РІЯ</span></h1>
-      <p class="lead rv d2">Українська гра про далекобійників. Бери вантажі по всій Україні та Європі, збирай свій автопарк і будуй транспортну компанію з нуля.</p>
+      <span class="pill rv"><i></i>Закритий тест · версія 1.19</span>
+      <div class="htitle rv d1"><img class="appicon" src="img/icon.png" alt="Іконка гри Ванторія"><h1>ВАНТО<span>РІЯ</span></h1></div>
+      <p class="lead rv d2">Почни зі старенької «Таврії» і першої посилки. Збери автопарк, найми водіїв, затюнінгуй техніку і збудуй свою транспортну компанію на всю Україну та Європу.</p>
       <div class="btns rv d3">
         <span class="btn primary soon"><svg><use href="#s-gp"/></svg><span><small>Скоро в</small>Google Play</span></span>
         <span class="btn soon"><svg><use href="#s-ap"/></svg><span><small>Скоро в</small>App Store</span></span>
@@ -279,110 +316,137 @@ footer .bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;fl
         <a class="btn" data-link="discord" target="_blank" rel="noopener"><svg><use href="#s-dc"/></svg>Discord</a>
       </div>
     </div>
-    <div class="phone rv d2"><img src="img/shots/s2.jpg" alt="Ванторія: фура їде картою України"></div>
+    <div class="phone rv d2"><img src="img/shots/map.webp" alt="Ванторія: карта Житомирщини з містами й гаражами"></div>
   </div>
-  <a class="scroll" href="#game" aria-label="Гортати вниз"></a>
+  <a class="scroll" href="#path" aria-label="Гортати вниз"></a>
 </section>
 
 <div class="stats">
   <div class="wrap">
     <div class="grid rv">
-      <div class="stat"><b data-count="19">19</b><span>машин</span></div>
-      <div class="stat"><b data-count="3">3</b><span>причепи</span></div>
+      <div class="stat"><b data-count="45">45</b><span>машин</span></div>
+      <div class="stat"><b data-count="9">9</b><span>причепів</span></div>
+      <div class="stat"><b data-count="130" data-suffix="+">130+</b><span>міст</span></div>
       <div class="stat"><b data-count="6">6</b><span>країн</span></div>
-      <div class="stat"><b>100%</b><span>офлайн-соло</span></div>
     </div>
   </div>
 </div>
 
-<section id="game">
+<section id="path">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">Твій шлях</div>
+      <h2>Від «Таврії» до транспортної імперії</h2>
+      <p class="sub">Гра на місяці, а не на один вечір. Кожен етап відкриває нові машини, маршрути й можливості.</p>
+    </div>
+    <ol class="path">
+      <li class="rv"><div class="pic"><img src="img/cars/tavriia-start.webp" alt="Таврія Старт" loading="lazy"></div><b>Старт</b><h3>Перша посилка</h3><p>Обираєш одне з 26 стартових міст, сідаєш у стареньку «Таврію» і береш перші замовлення.</p></li>
+      <li class="rv d1"><div class="pic"><img src="img/fleet/halych-maks.webp" alt="Галич Макс" loading="lazy"></div><b>Перші дні</b><h3>Фургони й вантажівки</h3><p>Більші машини, більші вантажі: продукти в холодильнику, будматеріали, техніка.</p></li>
+      <li class="rv d2"><div class="pic"><img src="img/fleet/reinmark-r20.webp" alt="Рейнмарк R20" loading="lazy"></div><b>~1 тиждень</b><h3>Перший тягач</h3><p>Причепи, міжнародні рейси й дозволи на нові країни.</p></li>
+      <li class="rv d3"><div class="pic"><img src="img/fleet/sveia-korol.webp" alt="Свея Король" loading="lazy"></div><b>Місяці</b><h3>Своя компанія</h3><p>Наймані водії, гаражі в різних містах, 25 рівнів компанії і топові тягачі.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="play" id="game">
   <div class="wrap">
     <div class="head rv">
-      <div class="eyebrow">Про гру</div>
-      <h2>Твоя дорога. Твій автопарк.</h2>
-      <p class="sub">Починаєш з однієї старенької машини й першого рейсу. Далі все залежить від тебе: які вантажі брати, куди їхати і що купити наступним.</p>
+      <div class="eyebrow">Що в грі</div>
+      <h2>Більше, ніж просто їздити</h2>
+      <p class="sub">Ти водій, механік і власник компанії одночасно. Кожне рішення впливає на прибуток.</p>
     </div>
     <div class="features">
-      <div class="feat rv">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg></div>
-        <h3>Справжня карта</h3>
-        <p>Міста, області й дороги України та сусідніх країн. Фура їде картою в реальному часі.</p>
-      </div>
-      <div class="feat rv d1">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
-        <h3>Свій автопарк</h3>
-        <p>19 машин і 3 причепи: від маленького фургона до магістрального тягача.</p>
-      </div>
-      <div class="feat rv d2">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.6 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v12"/></svg></div>
-        <h3>Жива економіка</h3>
-        <p>Гривні, карбованці й марки. Порівнюй виплати, рахуй пальне і заробляй більше.</p>
-      </div>
-      <div class="feat rv d3">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 9 16.5 19 6.5"/></svg></div>
-        <h3>Грай офлайн</h3>
-        <p>Соло-режим працює без інтернету. Онлайн-функції з'являться згодом.</p>
-      </div>
+      <div class="feat rv"><div class="ic">📜</div><h3>Контракти міст</h3><p>Місто замовляє серію з 3–6 доставок до терміну й платить бонус зверху. «Термінові» дають ×1,6.</p></div>
+      <div class="feat rv d1"><div class="ic">🧑‍✈️</div><h3>Наймані водії</h3><p>Твої машини працюють, поки тебе немає. Признач маршрут, і водій возить сам.</p></div>
+      <div class="feat rv d2"><div class="ic">🔧</div><h3>Тюнінг 3.0</h3><p>19 деталей у 5 вкладках, 5 стадій від «Стрит» до «Легенди». У кожної деталі є плюс і мінус.</p></div>
+      <div class="feat rv d3"><div class="ic">🎨</div><h3>Свій стиль</h3><p>14 фарб, хром, хамелеон, неон, наліпки й обвіс: кенгурятник, люстра, хром-труби. Видно на машині.</p></div>
+      <div class="feat rv"><div class="ic">🎖️</div><h3>Кар'єра водія</h3><p>12 звань від «Новачка» до «Абсолюта» і навички: Торговець, Економний водій, Механік, Бригадир.</p></div>
+      <div class="feat rv d1"><div class="ic">🏢</div><h3>Рівні компанії</h3><p>25 рівнів розширення, кожен додає +1% до оплати всіх вантажів назавжди.</p></div>
+      <div class="feat rv d2"><div class="ic">🎪</div><h3>Живі міста</h3><p>Ярмарки, фестивалі, будівельний бум: щокілька годин вантажі в такі міста оплачуються на 12–20% краще.</p></div>
+      <div class="feat rv d3"><div class="ic">🏆</div><h3>Цілі й статистика</h3><p>8 довгих ланцюжків, 48 етапів з нагородами і графік доходу твоєї компанії.</p></div>
     </div>
   </div>
 </section>
 
-<section class="play" id="play">
-  <div class="wrap split">
-    <div class="rv">
-      <div class="eyebrow">Як грати</div>
-      <h2>Від першого рейсу до власної компанії</h2>
-      <ul class="steps">
-        <li><b>1</b><div><h3>Обери місто старту</h3><p>Там буде твій перший гараж. Кожне місто має свої вантажі й ціни.</p></div></li>
-        <li><b>2</b><div><h3>Візьми вигідний вантаж</h3><p>Порівнюй відстань, вагу й чистий заробіток після пального.</p></div></li>
-        <li><b>3</b><div><h3>Їдь і розвивайся</h3><p>Доставляй вчасно, купуй нові машини й відкривай нові маршрути.</p></div></li>
-      </ul>
+<section id="screens">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">Скріни</div>
+      <h2>Як це виглядає</h2>
+      <p class="sub">Знімки з тестової версії 1.19. Деталі ще змінюються.</p>
     </div>
-    <div class="shots rv d1">
-      <button data-zoom="img/shots/s1.jpg" aria-label="Збільшити скріншот"><img src="img/shots/s1.jpg" alt="Біржа вантажів у місті Тернопіль" loading="lazy"></button>
-      <button data-zoom="img/shots/s2.jpg" aria-label="Збільшити скріншот"><img src="img/shots/s2.jpg" alt="Рейс Львів — Тернопіль на карті" loading="lazy"></button>
-    </div>
+  </div>
+  <div class="gallery rv d1">
+    <button data-zoom="img/shots/map.webp"><img src="img/shots/map.webp" alt="Карта з містами" loading="lazy"><span>Карта</span></button>
+    <button data-zoom="img/shots/garage.webp"><img src="img/shots/garage.webp" alt="Гараж і автопарк" loading="lazy"><span>Гараж</span></button>
+    <button data-zoom="img/shots/tuning.webp"><img src="img/shots/tuning.webp" alt="Тюнінг машини" loading="lazy"><span>Тюнінг</span></button>
+    <button data-zoom="img/shots/contracts.webp"><img src="img/shots/contracts.webp" alt="Контракти міст" loading="lazy"><span>Контракти</span></button>
+    <button data-zoom="img/shots/profile.webp"><img src="img/shots/profile.webp" alt="Профіль і звання водія" loading="lazy"><span>Профіль</span></button>
   </div>
 </section>
 
-<section id="fleet">
+<section class="play" id="fleet">
   <div class="wrap">
     <div class="head rv">
       <div class="eyebrow">Автопарк</div>
-      <h2>Машини на будь-який вантаж</h2>
-      <p class="sub">Усі моделі в грі вигадані, але кожна має свій характер.</p>
+      <h2>45 машин і 9 причепів</h2>
+      <p class="sub">Від легковика до магістрального тягача. Усі моделі вигадані, кожна намальована окремо і має свій характер.</p>
     </div>
     <div class="fleet">
-      <div class="car rv"><img src="img/cars/tavriia-start.webp" alt="Таврія Старт" loading="lazy"><div><h3>Таврія Старт</h3><span>Легкова</span></div></div>
-      <div class="car rv d1"><img src="img/cars/halych-mini.webp" alt="Галич Міні" loading="lazy"><div><h3>Галич Міні</h3><span>Фургон</span></div></div>
-      <div class="car rv d2"><img src="img/cars/bizon-130.webp" alt="Бізон 130" loading="lazy"><div><h3>Бізон 130</h3><span>Бортова</span></div></div>
-      <div class="car rv d3"><img src="img/cars/bizon-samoskyd.webp" alt="Бізон Самоскид" loading="lazy"><div><h3>Бізон Самоскид</h3><span>Самоскид</span></div></div>
-      <div class="car rv"><img src="img/cars/karpaty-mizhmisto.webp" alt="Карпати Міжмісто" loading="lazy"><div><h3>Карпати Міжмісто</h3><span>Автобус</span></div></div>
-      <div class="car rv d1"><img src="img/cars/limozh-mahistral.webp" alt="Лімож Магістраль" loading="lazy"><div><h3>Лімож Магістраль</h3><span>Тягач</span></div></div>
-      <div class="car rv d2"><img src="img/cars/montana-klasyk.webp" alt="Монтана Класик" loading="lazy"><div><h3>Монтана Класик</h3><span>Тягач</span></div></div>
-      <div class="car rv d3"><img src="img/cars/reinmark-r18.webp" alt="Рейнмарк R18" loading="lazy"><div><h3>Рейнмарк R18</h3><span>Тягач</span></div></div>
+      <div class="car rv"><img src="img/fleet/tavriia-pikap.webp" alt="Таврія Пікап" loading="lazy"><div><h3>Таврія «Пікап»</h3><span>Пікап</span></div></div>
+      <div class="car rv d1"><img src="img/fleet/halych-kholodok.webp" alt="Галич Холодок" loading="lazy"><div><h3>Галич «Холодок»</h3><span>Холодильник</span></div></div>
+      <div class="car rv d2"><img src="img/fleet/halych-evakuator.webp" alt="Галич Евакуатор" loading="lazy"><div><h3>Галич «Евакуатор»</h3><span>Евакуатор</span></div></div>
+      <div class="car rv d3"><img src="img/fleet/bizon-mikser.webp" alt="Бізон Міксер" loading="lazy"><div><h3>Бізон «Міксер»</h3><span>Бетон</span></div></div>
+      <div class="car rv"><img src="img/fleet/dnipro-vsiudykhid.webp" alt="Дніпро Всюдихід" loading="lazy"><div><h3>Дніпро «Всюдихід»</h3><span>6×6</span></div></div>
+      <div class="car rv d1"><img src="img/fleet/karpaty-turyst.webp" alt="Карпати Турист" loading="lazy"><div><h3>Карпати «Турист»</h3><span>Автобус</span></div></div>
+      <div class="car rv d2"><img src="img/fleet/montana-kovboi.webp" alt="Монтана Ковбой" loading="lazy"><div><h3>Монтана «Ковбой»</h3><span>Тягач</span></div></div>
+      <div class="car rv d3"><img src="img/fleet/norden-n7.webp" alt="Норден N7" loading="lazy"><div><h3>Норден «N7»</h3><span>Тягач</span></div></div>
     </div>
-    <p class="more rv">І ще 11 машин та 3 причепи вже в грі. Нові додаватимемо з оновленнями.</p>
+    <div class="trailers rv">
+      <img src="img/fleet/trailer-avtovoz.webp" alt="Причіп автовоз" loading="lazy">
+      <img src="img/fleet/trailer-lisovoz.webp" alt="Причіп лісовоз" loading="lazy">
+      <img src="img/fleet/trailer-konteiner.webp" alt="Причіп контейнер" loading="lazy">
+      <img src="img/fleet/trailer-tral.webp" alt="Причіп трал" loading="lazy">
+    </div>
+    <p class="more rv">Автовоз, лісовоз, контейнер, трал, самоскид і не тільки. Нові машини додаються з оновленнями.</p>
   </div>
 </section>
 
 <section class="map" id="map">
-  <div class="wrap">
-    <div class="head rv">
+  <div class="wrap split">
+    <div class="rv">
       <div class="eyebrow">Карта</div>
-      <h2>6 країн на старті</h2>
-      <p class="sub">Їздиш Україною та сусідніми країнами Європи. Нові країни відкриватимуться з оновленнями.</p>
+      <h2>130+ міст у 6 країнах</h2>
+      <p class="sub">Обласні центри й 83 районні міста в усіх областях України та Криму: Жмеринка, Біла Церква, Умань, Слов'янськ, Феодосія. У кожного свої підприємства й вантажі. Сусідні країни відкриваються дозволами за рівнем.</p>
+      <div class="countries" style="margin-top:28px">
+        <span class="country"><i>🇺🇦</i>Україна</span>
+        <span class="country"><i>🇵🇱</i>Польща</span>
+        <span class="country"><i>🇲🇩</i>Молдова</span>
+        <span class="country"><i>🇷🇴</i>Румунія</span>
+        <span class="country"><i>🇸🇰</i>Словаччина</span>
+        <span class="country"><i>🇭🇺</i>Угорщина</span>
+        <span class="country next">+ далі буде</span>
+      </div>
     </div>
-    <div class="countries rv d1">
-      <span class="country"><i>🇺🇦</i>Україна</span>
-      <span class="country"><i>🇵🇱</i>Польща</span>
-      <span class="country"><i>🇲🇩</i>Молдова</span>
-      <span class="country"><i>🇷🇴</i>Румунія</span>
-      <span class="country"><i>🇸🇰</i>Словаччина</span>
-      <span class="country"><i>🇭🇺</i>Угорщина</span>
-      <span class="country next">+ далі буде</span>
+    <div class="shots rv d1">
+      <button data-zoom="img/shots/atlas.webp" aria-label="Збільшити скріншот"><img src="img/shots/atlas.webp" alt="Карта області з атласом" loading="lazy"></button>
     </div>
-    <div class="road"></div>
+  </div>
+</section>
+
+<section id="next">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">Що далі</div>
+      <h2>Гра росте з кожним оновленням</h2>
+      <p class="sub">Ми не робимо гру, яку можна пройти за місяць. Прокачаних гравців чекає новий контент.</p>
+    </div>
+    <div class="road-map">
+      <div class="rm rv"><em class="now">У роботі</em><h3>Мальована карта</h3><p>Ліси, поля, річки й міста на своїх місцях, плюс перемикач «супутник».</p></div>
+      <div class="rm rv d1"><em class="now">У роботі</em><h3>Нові машини</h3><p>Лісовоз, електровантажівка, зерновоз, скотовоз, цементовоз і мега-тент.</p></div>
+      <div class="rm rv d2"><em>Згодом</em><h3>Онлайн</h3><p>Рейтинги, спільні події та змагання компаній.</p></div>
+      <div class="rm rv d3"><em>Згодом</em><h3>Нові країни</h3><p>Карта розширюватиметься на захід Європи.</p></div>
+    </div>
   </div>
 </section>
 
@@ -444,6 +508,7 @@ footer .bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;fl
       <details><summary>Коли вийде гра?</summary><p>Зараз іде закритий тест. Дату релізу першими оголосимо в Telegram і Discord.</p></details>
       <details><summary>На яких пристроях можна грати?</summary><p>Ванторія виходить на Android та iOS.</p></details>
       <details><summary>Чи потрібен інтернет?</summary><p>Ні, соло-режим працює повністю офлайн. Онлайн-функції з'являться згодом.</p></details>
+      <details><summary>Скільки триває гра?</summary><p>Довго. Перший тягач з'являється приблизно за тиждень, якщо грати годину на день, топовий — приблизно за два місяці. А далі є рівні компанії, цілі й нові машини та країни з оновленнями.</p></details>
       <details><summary>Як потрапити в тест?</summary><p>Приєднуйся до нашого Discord і стеж за Telegram: там ми анонсуємо набір тестерів.</p></details>
       <details><summary>Куди писати про баги та ідеї?</summary><p>У наш Telegram-бот <a href="https://t.me/vantoriia_help_bot" target="_blank" rel="noopener" style="color:var(--accent2)">@vantoriia_help_bot</a>, у Discord-сервер гри або на пошту <a href="mailto:vantoriia.game@gmail.com" style="color:var(--accent2)">vantoriia.game@gmail.com</a>.</p></details>
     </div>
@@ -465,13 +530,13 @@ footer .bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;fl
   <div class="wrap">
     <div class="top">
       <div>
-        <div class="brand"><img src="img/favicon.png" alt=""><span class="bt">ВАНТО<span>РІЯ</span></span></div>
+        <div class="brand"><img src="img/icon.png" alt=""><span class="bt">ВАНТО<span>РІЯ</span></span></div>
         <div>Українська мобільна гра про далекобійників і вантажоперевезення.</div>
         <div class="socials" data-socials></div>
       </div>
       <div>
         <h4>Гра</h4>
-        <ul><li><a href="#game">Про гру</a></li><li><a href="#fleet">Автопарк</a></li><li><a href="#map">Карта</a></li><li><a href="#faq">FAQ</a></li></ul>
+        <ul><li><a href="#game">Про гру</a></li><li><a href="#screens">Скріни</a></li><li><a href="#fleet">Автопарк</a></li><li><a href="#map">Карта</a></li><li><a href="#faq">FAQ</a></li></ul>
       </div>
       <div>
         <h4>Контакти</h4>
@@ -526,7 +591,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{
   e.target.classList.add('in');io.unobserve(e.target);
   e.target.querySelectorAll('[data-count]').forEach(el=>{
     const n=+el.dataset.count,t0=performance.now();
-    const step=t=>{const p=Math.min((t-t0)/1200,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)};
+    const step=t=>{const p=Math.min((t-t0)/1200,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+(el.dataset.suffix||'');if(p<1)requestAnimationFrame(step)};
     requestAnimationFrame(step);
   });
 }),{threshold:.15});
